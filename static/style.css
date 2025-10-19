@@ -1,0 +1,82 @@
+body {
+    background-color: #0c0c0c; /* A very dark gray, almost black */
+    color: #cccccc;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 16px;
+    margin: 0;
+}
+
+.terminal {
+    padding: 15px;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+#history p, #history div {
+    margin: 0;
+    line-height: 1.5;
+    white-space: pre-wrap; /* Allows text to wrap */
+    word-wrap: break-word;
+}
+
+.success {
+    color: #4caf50; /* Green color for success messages */
+}
+
+.prompt {
+    margin-right: 8px;
+}
+
+.bot-prompt {
+    color: #03a9f4; /* A light blue for the bot's prompt */
+}
+
+.input-line {
+    display: flex;
+    align-items: center;
+}
+
+.input-field {
+    background: transparent;
+    border: none;
+    color: #cccccc;
+    font-family: inherit;
+    font-size: inherit;
+    flex-grow: 1; /* Takes up the remaining space */
+    outline: none;
+    padding: 0;
+}
+
+/* --- FIX: Animation renamed to 'blink-input' --- */
+.input-field:focus {
+    animation: blink-input 1s step-end infinite;
+}
+
+/* This is the animation for the INPUT FIELD's cursor */
+@keyframes blink-input {
+    from, to {
+        border-right: 2px solid #cccccc;
+    }
+    50% {
+        border-right-color: transparent;
+    }
+}
+
+/* --- FIX: Animation renamed to 'blink-cursor' --- */
+.typing-effect::after {
+    content: '█'; /* This is a block character for the cursor */
+    display: inline-block;
+    animation: blink-cursor 1s step-end infinite;
+}
+
+/* This is the animation for the TYPING effect's cursor */
+@keyframes blink-cursor {
+    from, to {
+        color: #cccccc;
+    }
+    50% {
+        color: transparent;
+    }
+}
+

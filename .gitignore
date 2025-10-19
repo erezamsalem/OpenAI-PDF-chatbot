@@ -1,0 +1,35 @@
+--- Secrets ---
+
+Ignore the file containing the secret OpenAI API key.
+
+This is the most important line for security!
+
+.env
+
+--- Python ---
+
+Ignore virtual environment folders (common names)
+
+.venv/
+venv/
+env/
+
+Ignore Python cache files and folders that are generated automatically
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+--- IDE/Editor ---
+
+Ignore settings folders from common editors like VS Code and PyCharm
+
+.vscode/
+.idea/
+
+--- Operating System ---
+
+Ignore macOS specific files
+
+.DS_Store
